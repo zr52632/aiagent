@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <p align="center">
  <img src="https://img.shields.io/badge/Spring%20Boot-3.5.15-blue.svg" alt="Downloads">
  <img src="https://img.shields.io/badge/Vue-3.2-blue.svg" alt="Downloads">
@@ -486,3 +487,6 @@
 | ![](/.image/admin-uniapp/07.png) | ![](/.image/admin-uniapp/08.png) | ![](/.image/admin-uniapp/09.png) |
 
 目前已经实现登录、我的、工作台、编辑资料、头像修改、密码修改、常见问题、关于我们等基础功能。
+=======
+# aiagent
+>>>>>>> 1060360fa9691c14f93edd32753f7a01375fb995
