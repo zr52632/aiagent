@@ -32,6 +32,13 @@
             <version>${revision}</version>
         </dependency>
 
+        <!-- 作用：把排污管控模块打进 yudao-server，使其接口随服务一起启动 -->
+        <dependency>
+            <groupId>cn.iocoder.boot</groupId>
+            <artifactId>yudao-module-env</artifactId>
+            <version>${revision}</version>
+        </dependency>
+
         <!-- 会员中心。默认注释，保证编译速度 -->
 <!--        <dependency>-->
 <!--            <groupId>cn.iocoder.boot</groupId>-->

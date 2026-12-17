@@ -191,7 +191,7 @@ spring:
     dashscope: # 通义千问
       api-key: ${DASHSCOPE_API_KEY:sk-xxxx}
     deepseek: # DeepSeek
-      api-key: ${DEEPSEEK_API_KEY:sk-xxxx}
+      api-key: ${DEEPSEEK_API_KEY:sk-962653cf21e54d96bfe8426e9f395160}
       chat:
         options:
           model: deepseek-v4-flash
@@ -400,7 +400,13 @@ yudao:
     ignore-visit-urls:
       - /admin-api/system/user/profile/**
       - /admin-api/system/auth/**
-    ignore-tables:
+    ignore-tables: # 排污管控表不参与多租户过滤（表未设 tenant_id 字段）
+      - env_device
+      - env_telemetry_data
+      - env_alert_rule
+      - env_alert_record
+      - env_agent_message
+      - env_agent_file
     ignore-caches:
       - user_role_ids
       - permission_menu_ids
